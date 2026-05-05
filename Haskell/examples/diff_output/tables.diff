@@ -1,0 +1,46 @@
+diff --git "a/examples\\expected_output\\tables.html" "b/examples\\output\\tables.html"
+index 70fde47..6195cf3 100644
+--- "a/examples\\expected_output\\tables.html"
++++ "b/examples\\output\\tables.html"
+@@ -8,31 +8,16 @@
+ 
+ <body>
+     <table>
+-        <thead>
+-            <tr>
+-                <th>Tables</th>
+-                <th>Are</th>
+-                <th>Cool</th>
+-            </tr>
+-        </thead>
+-        <tbody>
+-            <tr>
+-                <td>here</td>
+-                <td>is</td>
+-                <td>data</td>
+-            </tr>
+-            <tr>
+-                <td>here</td>
+-                <td>is</td>
+-                <td>data</td>
+-            </tr>
+-            <tr>
+-                <td>here</td>
+-                <td>is also</td>
+-                <td><strong>bolded data</strong></td>
+-            </tr>
+-        </tbody>
+-    </table>
++<thead>
++<tr><th>Tables</th><th>Are</th><th>Cool</th></tr>
++</thead>
++<tbody>
++<tr><td>-------------</td><td>-------------</td><td>-----</td></tr>
++<tr><td>here</td><td>is</td><td>data</td></tr>
++<tr><td>here</td><td>is</td><td>data</td></tr>
++<tr><td>here</td><td>is also</td><td>**bolded data**</td></tr>
++</tbody>
++</table>
+ </body>
+ 
+ </html>
